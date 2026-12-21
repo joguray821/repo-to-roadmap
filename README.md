@@ -8,6 +8,11 @@ generates a practical plan: what it is, where to start, which 10 files to
 read first, and what to do on each of the next 7 days — plus a compact
 context block you can hand to Claude Code, Codex, or Cursor.
 
+
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](#quick-start)
+[![Dependencies](https://img.shields.io/badge/dependencies-none-green)](#quick-start)
+[![License](https://img.shields.io/github/license/joguray821/repo-to-roadmap?color=orange)](LICENSE)
+
 ## Quick start
 
 ```bash
